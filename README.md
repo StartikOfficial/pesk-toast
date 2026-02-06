@@ -1,3 +1,7 @@
+## Деплой
+
+Ссылка на страницу деплоя (GitHub Pages): https://startikofficial.github.io/pesk-toast/
+
 # Тестовое задание: React Toast Notification System
 
 ## Цель:
