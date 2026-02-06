@@ -1,25 +1,6 @@
-import React, { useState, type ReactNode } from 'react';
-import type { Toast } from '../types/types';
+import { createContext } from "react";
+import type { ToastContextValue } from "@app-types/types";
 
-
-export const ToastProvider: React.FC<{ children: ReactNode }> = ({ children }) => {
-  const [toasts, setToasts] = useState<Toast[]>([]);
-
-  const addToast = (toast: Omit<Toast, 'id'>) => {
-    
-  };
-
-  const removeToast = (id: string) => {
-    
-  };
-
-  return (
-   <>
-
-   </>
-  );
-};
-
-export const useToast = () => {
-  
-};
+export const ToastContext = createContext<ToastContextValue | undefined>(
+  undefined,
+);
